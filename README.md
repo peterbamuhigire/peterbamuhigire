@@ -1,4 +1,4 @@
-![Peter Bamuhigire, technology and business consultant in Kampala, Uganda](assets/peter-bamuhigire.jpg)
+![Peter Bamuhigire, technology and business consultant in Kampala, Uganda](assets/peter-profile-banner.jpg)
 
 I build software for the people who sell the stock, approve the purchase and explain the numbers at month-end. At Chwezi Core Systems I lead the technical work on Kraal Code, our enterprise resource planning platform. My work spans the initial design, deployment and support once a business depends on the system.
 
